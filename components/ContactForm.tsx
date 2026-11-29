@@ -49,9 +49,13 @@ export default function ContactForm() {
         </p>
       )}
 
-      <button type="submit" disabled={pending} className="btn-grad h-12 w-full text-[15px] disabled:opacity-60">
-        {pending ? "Sending…" : "Send message"}
-      </button>
+      <button
+  type="submit"
+  disabled={pending}
+  className="btn-grad h-12 w-full text-[15px] text-white disabled:opacity-60"
+>
+  {pending ? "Sending…" : "Send message"}
+</button>
     </form>
   );
 }

@@ -18,13 +18,7 @@ export default function ContactPage() {
           Let&apos;s build <span className="text-gradient">together.</span>
         </h1>
         <p className="mt-7 max-w-md text-lg text-[#9099ac]">Tell us what you need — we&apos;ll reply within 24 hours.</p>
-        <a
-          href={`https://wa.me/${WHATSAPP_NUMBER}`}
-          className="mt-8 inline-flex items-center gap-3 text-base text-white transition-colors hover:text-[#3b82f6]"
-        >
-          <MessageCircle size={20} className="text-[#2f64ee]" strokeWidth={1.6} />
-          WhatsApp: {WHATSAPP_DISPLAY}
-        </a>
+       
       </div>
       <ContactForm />
     </section>
